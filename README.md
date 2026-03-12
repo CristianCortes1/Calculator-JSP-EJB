@@ -42,20 +42,20 @@ El usuario introduce los valores en el formulario y selecciona la operación des
 
 El proyecto sigue la estructura típica de una aplicación empresarial:
 
-
+```
 CalculatorApp
 │
 ├── Web Module
-│ ├── calcjsp.jsp
-│ ├── style.css
-│ └── CalcServlet.java
+│   ├── calcjsp.jsp
+│   ├── style.css
+│   └── CalcServlet.java
 │
 ├── EJB Module
-│ └── CalculatorBean.java
+│   └── CalculatorBean.java
 │
 └── EAR Module
-└── Configuración de la aplicación
-
+    └── Configuración de la aplicación
+```
 
 ## Cómo ejecutar el proyecto
 
